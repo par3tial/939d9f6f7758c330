@@ -1,0 +1,529 @@
+[Script Info]
+Title: English (US)
+Original Script: kodansha  [http://www.crunchyroll.com/user/kodansha]
+Original Translation: 
+Original Editing: 
+Original Timing: 
+Synch Point: 
+Script Updated By: 
+Update Details: 
+ScriptType: v4.00+
+Collisions: Normal
+PlayResX: 640
+PlayResY: 360
+Timer: 0.0000
+WrapStyle: 0
+
+[V4+ Styles]
+Format: Name,Fontname,Fontsize,PrimaryColour,SecondaryColour,OutlineColour,BackColour,Bold,Italic,Underline,Strikeout,ScaleX,ScaleY,Spacing,Angle,BorderStyle,Outline,Shadow,Alignment,MarginL,MarginR,MarginV,Encoding
+Style: Default,Arial,20,&H00FFFFFF,&H000000FF,&H00000000,&H00000000,0,0,0,0,100,100,0,0,1,2,2,2,0010,0010,0010,1
+Style: Main,Trebuchet MS,24,&H00FFFFFF,&H000000FF,&H00000000,&H00000000,0,0,0,0,100,100,0,0,1,2,1,2,0010,0010,0018,1
+Style: Italics,Trebuchet MS,24,&H00FFFFFF,&H000000FF,&H00000000,&H00000000,0,-1,0,0,100,100,0,0,1,2,1,2,0010,0010,0018,1
+Style: Flashback,Trebuchet MS,24,&H00FFFFFF,&H000000FF,&H00500000,&H00500000,0,0,0,0,100,100,0,0,1,2,1,2,0010,0010,0018,1
+Style: Flashback_Italics,Trebuchet MS,24,&H00FFFFFF,&H000000FF,&H00500000,&H00500000,0,-1,0,0,100,100,0,0,1,2,1,2,0010,0010,0018,1
+Style: Main - Top,Trebuchet MS,24,&H00FFFFFF,&H000000FF,&H00000000,&H00000000,0,0,0,0,100,100,0,0,1,2,1,8,0010,0010,0018,1
+Style: Italics_Top,Trebuchet MS,24,&H00FFFFFF,&H000000FF,&H00000000,&H00000000,0,-1,0,0,100,100,0,0,1,2,1,8,0010,0010,0018,1
+Style: Show_Title,Arial,20,&H00CD9612,&H000000FF,&H00FFFFFF,&H00000000,-1,0,0,0,100,100,0,0,3,2,0,8,0010,0010,0010,1
+Style: Show_Title_Border,Arial,24,&HFFCD9612,&H000000FF,&H00FEFEFE,&H00000000,-1,0,0,0,100,100,0,0,3,3,0,8,0010,0010,0010,1
+Style: Ep_Title,Times New Roman,18,&H00FFFFFF,&H000000FF,&H8C000000,&H8C000000,-1,0,0,0,100,100,0,0,1,1,0,3,0010,0040,0050,1
+Style: Next_Ep_Title,Times New Roman,26,&H00250C00,&H000000FF,&H00D3DFDE,&H00000000,-1,0,0,0,100,100,0,0,3,2,0,2,0010,0010,0110,1
+Style: sign_1407_3_Tokyo__Present_D,Times New Roman,24,&H00FFFFFF,&H000000FF,&H50000000,&H00000000,-1,0,0,0,100,100,0,0,1,2,0,2,0010,0010,0090,1
+Style: sign_4961_43_It_hurts,Times New Roman,24,&H00FFFFFF,&H000000FF,&H00000000,&H00000000,-1,0,0,0,100,100,0,0,1,2,0,5,0010,0010,0000,1
+Style: sign_5362_56_Pain_Nullificati,Times New Roman,24,&H00FFFFFF,&H000000FF,&H00030093,&H00000000,-1,0,0,0,100,100,0,0,1,2,0,5,0218,0218,0000,1
+Style: sign_5389_57__Acquired_,Times New Roman,16,&H00FFFFFF,&H000000FF,&H00030093,&H00000000,-1,0,0,0,100,100,0,0,1,2,0,2,0010,0010,0124,1
+Style: sign_5406_61_Pain,Times New Roman,14,&H00FFFFFF,&H000000FF,&H00140A1A,&H00000000,-1,0,0,0,100,100,0,0,1,2,0,4,0060,0522,0000,1
+Style: sign_5406_62_Nullification,Times New Roman,14,&H00FFFFFF,&H000000FF,&H00140A1A,&H00000000,-1,0,0,0,100,100,0,0,1,2,0,6,0525,0030,0000,1
+Style: sign_5421_60_Creating_a_body_,Times New Roman,24,&H00FFFFFF,&H000000FF,&H00040A2D,&H00000000,-1,0,0,0,100,100,0,0,1,2,0,5,0190,0190,0000,1
+Style: sign_5820_68_Heat_Resistance_,Times New Roman,20,&H00FFFFFF,&H000000FF,&H00040A2D,&H00000000,-1,0,0,0,100,100,0,0,1,2,0,8,0080,0400,0155,1
+Style: sign_5820_69_Cold_Resistance,Times New Roman,20,&H00DEDCC4,&H000000FF,&H00400708,&H00000000,-1,0,0,0,100,100,0,0,1,2,0,8,0402,0083,0155,1
+Style: sign_5879_71_Thermal_Fluctuat,Times New Roman,20,&H00FFFFFF,&H000000FF,&H00040A2D,&H00000000,-1,0,0,0,100,100,0,0,1,2,0,2,0010,0010,0060,1
+Style: sign_6524_80_Consistency_not_,Trebuchet MS,20,&H00FFFFFF,&H000000FF,&H00321C1C,&H00000000,-1,0,0,0,100,100,0,0,1,4,0,8,0074,0074,0110,1
+Style: sign_6547_86_Employing_Altern,Arial,20,&H00495962,&H000000FF,&H00B7DFE7,&H00000000,0,0,0,0,100,100,0,0,1,4,0,8,0173,0173,0235,1
+Style: sign_6571_89_Electric_Current,Times New Roman,24,&H00FFFFFF,&H000000FF,&H00241513,&H00000000,-1,0,0,0,100,100,0,0,1,2,0,5,0159,0159,0000,1
+Style: sign_7648_110_Unique_Skill_Pre,Times New Roman,12,&H00FFFFFF,&H000000FF,&H00000000,&H00000000,-1,0,0,0,100,100,0,0,1,2,0,8,0010,0010,0152,1
+Style: sign_8749_130_Episode_1__The_S,Times New Roman,18,&H00FFFFFF,&H000000FF,&HB4000000,&H00000000,0,0,0,0,100,100,0,0,1,2,0,3,0268,0040,0050,1
+Style: sign_10188_148_Rock,Times New Roman,26,&H00E5F1F0,&H000000FF,&H00160D07,&H00000000,-1,0,0,0,100,100,0,0,1,2,0,2,0329,0245,0180,1
+Style: sign_10805_158_Plant,Times New Roman,24,&H00A8AF72,&H000000FF,&H00BFD3BD,&H00000000,-1,0,0,0,100,100,0,0,1,2,0,8,0141,0436,0162,1
+Style: sign_10805_159_Intake,Times New Roman,16,&H00ADAB88,&H000000FF,&H00BFD3BD,&H00000000,-1,0,0,0,100,100,0,0,1,0,0,8,0136,0453,0072,1
+Style: sign_10812_160_Disappear,Times New Roman,18,&H00CCE4E7,&H000000FF,&H00BFD3BD,&H00000000,-1,0,0,0,100,100,0,0,1,2,0,8,0467,0083,0192,1
+Style: sign_10805_161_Surge,Times New Roman,24,&H0061D077,&H000000FF,&H00A7D648,&H00000000,-1,0,0,0,100,100,0,0,1,1,0,8,0546,0026,0158,1
+Style: sign_12076_176_Manly,Times New Roman,26,&H0004058B,&H000000FF,&H0071B7E4,&H00000000,-1,0,0,0,100,100,0,0,1,2,0,8,0507,0050,0183,1
+Style: sign_12107_177__Self_proclaimed,Times New Roman,22,&H00EBEFFA,&H000000FF,&H00FFFFFF,&H00000000,-1,0,0,0,100,100,0,0,1,1,0,2,0406,0048,0104,1
+Style: sign_14133_210_Mimicry_Skill,Times New Roman,24,&H00BCDB99,&H000000FF,&H00BFD3BD,&H00000000,-1,0,0,0,100,100,0,0,1,0,0,8,0010,0010,0100,1
+Style: absorb,Times New Roman,24,&H00BCDB99,&H000000FF,&H00BFD3BD,&H00000000,-1,0,0,0,100,100,0,0,1,0,0,2,0010,0010,0100,1
+Style: sign_14850_224_Hipokute_Herbs,Times New Roman,20,&H00FFFFFF,&H000000FF,&H00000000,&H00000000,-1,0,0,0,100,100,0,0,1,4,0,8,0161,0323,0138,1
+Style: sign_14884_226_A_valuable_herb_,Times New Roman,12,&H00FFFFFF,&H000000FF,&H00000000,&H00000000,-1,0,0,0,100,100,0,0,1,4,0,8,0145,0305,0182,1
+Style: sign_15043_228_Magicules,Times New Roman,24,&H00FFFFFF,&H000000FF,&H00000000,&H00000000,-1,0,0,0,100,100,0,0,1,2,1,2,0429,0093,0118,1
+Style: sign_15070_232_Magicules_A_spec,Times New Roman,24,&H00BAC1BF,&H000000FF,&H00000000,&H00000000,-1,0,0,0,100,100,0,0,1,2,1,8,0079,0079,0150,1
+Style: sign_15241_235_Magical_Beings,Times New Roman,18,&H00FFFFFF,&H000000FF,&H00000000,&H00000000,-1,0,0,0,100,100,0,0,1,3,0,5,0253,0253,0000,1
+Style: sign_15241_236_Magicules,Times New Roman,12,&H00FFFFFF,&H000000FF,&H00000000,&H00000000,-1,0,0,0,100,100,0,0,1,3,0,8,0290,0290,0115,1
+Style: sign_15241_237_Magicules,Times New Roman,12,&H00FFFFFF,&H000000FF,&H00000000,&H00000000,-1,0,0,0,100,100,0,0,1,3,0,8,0387,0193,0155,1
+Style: sign_15241_238_Magicules,Times New Roman,12,&H00FFFFFF,&H000000FF,&H00000000,&H00000000,-1,0,0,0,100,100,0,0,1,3,0,8,0193,0387,0155,1
+Style: sign_15241_241_Magicules,Times New Roman,12,&H00FFFFFF,&H000000FF,&H00000000,&H00000000,-1,0,0,0,100,100,0,0,1,3,0,2,0386,0194,0155,1
+Style: sign_15241_240_Magicules,Times New Roman,12,&H00FFFFFF,&H000000FF,&H00000000,&H00000000,-1,0,0,0,100,100,0,0,1,3,0,2,0290,0290,0115,1
+Style: sign_15241_239_Magicules,Times New Roman,12,&H00FFFFFF,&H000000FF,&H00000000,&H00000000,-1,0,0,0,100,100,0,0,1,3,0,2,0195,0385,0155,1
+Style: sign_15787_250_Affirmative,Times New Roman,24,&H00FFFFFF,&H000000FF,&H00000000,&H00000000,-1,0,0,0,100,100,0,0,1,2,1,8,0421,0083,0110,1
+Style: sign_16029_256_Potion,Times New Roman,20,&H0092D877,&H000000FF,&H00EFFFE8,&H00000000,0,0,0,0,100,100,0,0,1,4,0,8,0290,0290,0020,1
+Style: sign_16473_262_Magistone_Ore,Times New Roman,18,&H00E5F1F0,&H000000FF,&H00160D07,&H00000000,-1,0,0,0,100,100,0,0,1,2,0,2,0466,0082,0160,1
+Style: sign_18051_283_____Water_Pressu,Times New Roman,24,&H00FFFFFF,&H000000FF,&H50000000,&H00000000,-1,0,0,0,100,100,0,0,1,3,0,2,0124,0132,0020,1
+Style: sign_18631_292_Notice_Physical_,Times New Roman,16,&H00FFFFFF,&H000000FF,&H00000000,&H00000000,-1,0,0,0,100,100,0,0,1,3,0,5,0224,0224,0000,1
+Style: sign_18685_294_Species_Skill_Se,Times New Roman,18,&H00000000,&H000000FF,&H00DEE7EC,&H00000000,-1,0,0,0,100,100,0,0,1,3,0,5,0242,0242,0000,1
+Style: sign_22511_349_Extra_,Times New Roman,28,&H00BAD5D8,&H000000FF,&H00000000,&H00000000,-1,0,0,0,100,100,0,0,1,0,0,2,0273,0273,0090,1
+Style: sign_22562_351_Magic_Sense,Times New Roman,24,&H00FFFFFF,&H000000FF,&H00714811,&H00000000,-1,0,0,0,100,100,0,0,1,2,0,5,0010,0010,0000,1
+Style: sign_22696_353_Would_you_like_t,Times New Roman,18,&H00C1D5DA,&H000000FF,&H007B6137,&H00000000,-1,0,0,0,100,100,0,0,1,2,0,8,0164,0164,0136,1
+Style: sign_27703_419_____Absolute_Sev,Times New Roman,24,&H00FFFFFF,&H000000FF,&H50000000,&H00000000,-1,0,0,0,100,100,0,0,1,1,2,2,0172,0172,0040,1
+Style: sign_27841_421_Unlimited_Impris,Times New Roman,24,&H00FFFFFF,&H000000FF,&H50000000,&H00000000,-1,0,0,0,100,100,0,0,1,1,2,2,0175,0175,0010,1
+Style: sign_28058_425_Summon,Times New Roman,24,&H00FFFFFF,&H000000FF,&H004E2611,&H00000000,-1,0,0,0,100,100,0,0,1,4,1,2,0426,0109,0147,1
+Style: sign_31457_472___Never_attempt_,Times New Roman,22,&H00FFFFFF,&H000000FF,&H64000000,&H64000000,0,0,0,0,100,100,0,0,1,1,1,2,0210,0220,0080,1
+Style: sign_33977_476_Meeting_the_Gobl,Times New Roman,26,&H00000000,&H000000FF,&H00DDE6EB,&H00000000,0,0,0,0,100,100,0,0,3,2,0,2,0199,0199,0110,1
+Style: sign_6555_88_Employing_Altern,Arial,20,&H00664C4D,&H000000FF,&H00E9F5F7,&H00000000,0,0,0,0,100,100,0,0,1,4,0,8,0173,0173,0235,1
+Style: sign_8118_119_Sage_will_transf,Times New Roman,24,&H004B4447,&H000000FF,&H00D9E4E5,&H00000000,-1,0,0,0,100,100,0,0,1,2,0,5,0163,0163,0000,1
+Style: sign_18521_288_Pain_Nullificati,Times New Roman,18,&H00000000,&H000000FF,&H00060098,&H00000000,-1,0,0,0,100,100,0,0,1,3,0,5,0243,0243,0000,1
+Style: sign_18533_289_Pain_Nullificati,Times New Roman,18,&H00000000,&H000000FF,&H00DCE8E8,&H00000000,-1,0,0,0,100,100,0,0,1,3,0,5,0243,0243,0000,1
+Style: sign_16480_202_Mimic_Black_Serp,Times New Roman,24,&H00FFFFFF,&H000000FF,&H00000000,&H00000000,-1,0,0,0,100,100,0,0,1,2,1,2,0197,0197,0105,1
+Style: sign_2170_2_The_Ameldo_River,Times New Roman,20,&H00000000,&H000000FF,&H0093D2DC,&H3C000000,-1,0,0,0,100,100,0,0,3,4,2,2,0010,0010,0100,1
+Style: sign_17935_188_Barren_Lands,Georgia,20,&H000C203A,&H000000FF,&H004993AA,&H00000000,0,0,0,0,100,100,0,0,1,2,0,2,0010,0010,0171,1
+Style: sign_18332_205_Leader_of_the_Fr,Times New Roman,14,&H00FFFFFF,&H000000FF,&H50000000,&H00000000,-1,0,0,0,100,100,0,0,1,1,1,2,0153,0153,0080,1
+Style: sign_31616_375_Charybdis,Times New Roman,28,&H00FFFFFF,&H000000FF,&H50000000,&H50000000,-1,0,0,0,100,100,0,0,1,1,2,2,0248,0248,0144,1
+Style: sign_20685_232_Sirius,Arial,18,&H00FFFFFF,&H000000FF,&H00351B9E,&H002E339B,-1,0,0,0,100,100,0,0,1,2,1,8,0339,0244,0088,1
+Style: sign_20679_220_Sirius,Arial,20,&H00FFFFFF,&H000000FF,&H006B97A9,&H006696A7,-1,0,0,0,100,100,0,0,1,2,1,8,0010,0010,0020,1
+Style: sign_20679_221_Altair__A_Record,Times New Roman,20,&H00333939,&H000000FF,&H00FCFFFF,&H00000000,-1,0,0,0,100,100,0,0,1,2,0,8,0010,0010,0020,1
+Style: sign_17319_145_Use_unique_skill,Times New Roman,20,&H00FFFFFF,&H000000FF,&H00000000,&H00000000,-1,0,0,0,100,100,0,0,1,0,0,2,0179,0179,0150,1
+Style: sign_33781_381_Preview,Times New Roman,24,&H00FFFFFF,&H000000FF,&H50000000,&H50000000,0,0,0,0,100,100,0,0,1,0,0,8,0045,0505,0065,1
+Style: sign_6095_39_Fire_Awareness,Times New Roman,18,&H00333B39,&H000000FF,&H00F0F7F6,&H00000000,0,0,0,0,100,100,0,0,1,2,0,8,0256,0256,0018,1
+Style: sign_26561_280_That_Time_I_Got_,Arial,6,&H00C78819,&H000000FF,&H00FFFFFF,&H00000000,-1,0,0,0,100,100,0,0,1,1,0,9,0116,0353,0136,1
+Style: sign_200_2_Demon_Guy_Crimso(blur2),Times New Roman,15,&H00FFFFFF,&H000000FF,&H00000000,&H00000000,-1,0,0,0,110,110,0,0,1,2,0,2,0010,0010,0105,1
+Style: Narration,Trebuchet MS,24,&H00FFFFFF,&H000000FF,&H00000050,&H00000050,0,-1,0,0,100,100,0,0,1,2,1,2,0010,0010,0018,1
+Style: sign_30547_367_Answer,Times New Roman,30,&H00000049,&H000000FF,&H00B8CFE0,&H00000000,-1,0,0,0,100,100,0,0,1,3,0,5,0245,0245,0000,1
+
+[Events]
+Format: Layer,Start,End,Style,Name,MarginL,MarginR,MarginV,Effect,Text
+Dialogue: 0,0:00:15.41,0:00:18.45,Show_Title,Title,0000,0000,0000,,{\fad(1500,1)}That {\c&H471E13&}Time {\c&HCD9612&}I Got {\c&H471E13&}Reincarnated {\c&HCD9612&}as a {\c&H7E4F0A&}Slime
+Dialogue: 0,0:01:30.19,0:01:34.61,Ep_Title,Title,0000,0000,0000,,{\fad(1500,500)}Episode 54: Those Approaching
+Dialogue: 0,0:01:31.35,0:01:32.98,Main - Top,Soei,0000,0000,0000,,Situation report.
+Dialogue: 0,0:01:33.32,0:01:35.83,Main - Top,Soei,0000,0000,0000,,A group of five, including \NHoly Knight Captain Hinata,
+Dialogue: 0,0:01:35.83,0:01:37.54,Main,Soei,0000,0000,0000,,is heading for Tempest.
+Dialogue: 0,0:01:37.77,0:01:39.44,Main,Soei,0000,0000,0000,,They seem to be of superior ability,
+Dialogue: 0,0:01:39.44,0:01:41.79,Main,Soei,0000,0000,0000,,as they managed to escape Soka's tracking.
+Dialogue: 0,0:01:41.79,0:01:43.49,Main,?,0000,0000,0000,,What?!
+Dialogue: 0,0:01:43.67,0:01:47.46,Main,Soei,0000,0000,0000,,Temple Knights from the surrounding nations \Nare moving toward Falmuth.
+Dialogue: 0,0:01:47.77,0:01:50.02,Main,Soei,0000,0000,0000,,They number over 30,000 in total.
+Dialogue: 0,0:01:50.44,0:01:53.75,Main,Soei,0000,0000,0000,,Their goal is to slay the demon \Nwho killed the Archbishop.
+Dialogue: 0,0:01:53.75,0:01:57.92,Main,Soei,0000,0000,0000,,And the demon who is providing Sir \NYoum's backing is that very killer.
+Dialogue: 0,0:01:57.92,0:01:59.92,Main,Soei,0000,0000,0000,,So long as this is the common understanding,
+Dialogue: 0,0:01:59.92,0:02:03.60,Main,Soei,0000,0000,0000,,we cannot expect aid from other nations \Nor from Falmuth's influential nobles.
+Dialogue: 0,0:02:04.40,0:02:08.64,Main,Diablo,0000,0000,0000,,I was mistaken to send \NReyhiem out as a messenger.
+Dialogue: 0,0:02:08.83,0:02:09.97,Main,Shion,0000,0000,0000,,That's right!
+Dialogue: 0,0:02:09.97,0:02:12.02,Main,Shion,0000,0000,0000,,This is your mistake, Diablo!
+Dialogue: 0,0:02:12.02,0:02:16.86,Main,Shion,0000,0000,0000,,As your superior, it seems I will \Nhave to take command in your place.
+Dialogue: 0,0:02:16.86,0:02:20.94,Main,Rimuru,0000,0000,0000,,And what exactly are you going to do, Shion?
+Dialogue: 0,0:02:20.94,0:02:25.20,Main,Shion,0000,0000,0000,,Of course, I will lead a force \Nto kill their royals and nobles—
+Dialogue: 0,0:02:25.20,0:02:26.94,Main,Rimuru,0000,0000,0000,,No, you will not!
+Dialogue: 0,0:02:29.08,0:02:31.86,Main,Rimuru,0000,0000,0000,,Diablo, everyone makes mistakes.
+Dialogue: 0,0:02:31.86,0:02:35.90,Main,Rimuru,0000,0000,0000,,Your identity being exposed isn't \Nthat big a problem, is it?
+Dialogue: 0,0:02:35.90,0:02:37.50,Main,Diablo,0000,0000,0000,,What? But...
+Dialogue: 0,0:02:37.75,0:02:41.51,Main,Diablo,0000,0000,0000,,If word gets out that a demon is involved, \NI won't be able to continue—
+Dialogue: 0,0:02:41.72,0:02:44.03,Main,Rimuru,0000,0000,0000,,Listen to me. When you mess up,
+Dialogue: 0,0:02:44.03,0:02:46.80,Main,Rimuru,0000,0000,0000,,what's important is how \Nyou bounce back from it.
+Dialogue: 0,0:02:47.15,0:02:51.32,Main,Rimuru,0000,0000,0000,,Anyone can assume responsibility and quit. \NThat's the easy way out.
+Dialogue: 0,0:02:51.32,0:02:55.32,Main,Shuna,0000,0000,0000,,That's right. \NYou're a servant of Great Rimuru.
+Dialogue: 0,0:02:55.55,0:02:58.57,Main,Shuna,0000,0000,0000,,You can't afford to lose heart \Nover such trivial matters.
+Dialogue: 0,0:02:58.88,0:03:00.90,Main,Benimaru,0000,0000,0000,,Yeah, what she said.
+Dialogue: 0,0:03:01.26,0:03:05.00,Main,Diablo,0000,0000,0000,,Then I may continue to carry out our plan?
+Dialogue: 0,0:03:05.21,0:03:06.66,Main,Rimuru,0000,0000,0000,,Of course.
+Dialogue: 0,0:03:06.82,0:03:09.88,Main,Rimuru,0000,0000,0000,,You have to see this through \Nto the very end.
+Dialogue: 0,0:03:10.08,0:03:11.79,Main,Rimuru,0000,0000,0000,,Or do you think you can't do it?
+Dialogue: 0,0:03:12.12,0:03:14.56,Main,Diablo,0000,0000,0000,,No, of course not!
+Dialogue: 0,0:03:15.28,0:03:17.76,Main,Diablo,0000,0000,0000,,Now that you have entrusted this task to me,
+Dialogue: 0,0:03:18.00,0:03:20.70,Main,Diablo,0000,0000,0000,,please allow me \Nto see it through to the end.
+Dialogue: 0,0:03:21.05,0:03:24.09,Main,Rimuru,0000,0000,0000,,Good. Get out there and redeem yourself.
+Dialogue: 0,0:03:25.62,0:03:26.96,Main,Diablo,0000,0000,0000,,Naturally.
+Dialogue: 0,0:03:27.28,0:03:30.72,Main,Shuna,0000,0000,0000,,Great Rimuru, regarding \Nthe Western Holy Church...
+Dialogue: 0,0:03:30.99,0:03:35.35,Main,Shuna,0000,0000,0000,,Why don't we talk to Adalmann, since he was \Na high-ranking priest in the Luminist cult?
+Dialogue: 0,0:03:35.56,0:03:38.22,Main,Rimuru,0000,0000,0000,,Adalmann? Who's that?
+Dialogue: 0,0:03:38.22,0:03:39.05,Italics_Top,Raphael,0000,0000,0000,,Answer.
+Dialogue: 0,0:03:39.05,0:03:41.61,Italics_Top,Raphael,0000,0000,0000,,He defended Clayman's castle.
+Dialogue: 0,0:03:41.61,0:03:45.61,Main,Rimuru,0000,0000,0000,,Oh! The Undead guy \Nthat Shuna turned into a friend?
+Dialogue: 0,0:03:46.36,0:03:49.62,Main,Gabiru,0000,0000,0000,,Adalmann is currently \Nat work in the Sealed Cave.
+Dialogue: 0,0:03:49.83,0:03:52.90,Main,Gabiru,0000,0000,0000,,I will use Thought Communication \Nto call him here right away.
+Dialogue: 0,0:03:52.90,0:03:53.80,Main,Rimuru,0000,0000,0000,,Thanks.
+Dialogue: 0,0:03:55.07,0:03:56.84,Main,Adalmann,0000,0000,0000,,Truly, this is divine grace!
+Dialogue: 0,0:03:57.09,0:03:58.84,Main,Adalmann,0000,0000,0000,,I am utterly delighted!
+Dialogue: 0,0:03:58.84,0:04:00.68,Main,Adalmann,0000,0000,0000,,I could not be more grateful
+Dialogue: 0,0:04:00.68,0:04:05.26,Main,Adalmann,0000,0000,0000,,for the good fortune of an \Naudience with your esteemed self!
+Dialogue: 0,0:04:05.26,0:04:06.54,Main,Rimuru,0000,0000,0000,,That greeting took too long!
+Dialogue: 0,0:04:06.55,0:04:09.18,Main,Adalmann,0000,0000,0000,,I am most honored by your praise.
+Dialogue: 0,0:04:09.18,0:04:10.39,Main,Rimuru,0000,0000,0000,,That wasn't praise!
+Dialogue: 0,0:04:10.39,0:04:12.16,Main,Shion,0000,0000,0000,,You have potential!
+Dialogue: 0,0:04:12.16,0:04:13.29,Main,Diablo,0000,0000,0000,,I agree.
+Dialogue: 0,0:04:13.78,0:04:14.77,Main,Shuna,0000,0000,0000,,Adalmann.
+Dialogue: 0,0:04:15.09,0:04:18.04,Main,Shuna,0000,0000,0000,,We don't have much time, \Nso let's get right to the point.
+Dialogue: 0,0:04:18.04,0:04:19.90,Main,Adalmann,0000,0000,0000,,O-Of course!
+Dialogue: 0,0:04:20.17,0:04:26.03,Main,Adalmann,0000,0000,0000,,I once served as a cardinal \Nin the Western Holy Church.
+Dialogue: 0,0:04:26.30,0:04:29.54,Main,Rimuru,0000,0000,0000,,Cardinal? Isn't that the highest rank?
+Dialogue: 0,0:04:31.19,0:04:33.82,Main,Adalmann,0000,0000,0000,,The Holy Empire Lubelius
+Dialogue: 0,0:04:33.82,0:04:37.79,Main,Adalmann,0000,0000,0000,,is a religious nation that \Nhas established Luminus as its god.
+Dialogue: 0,0:04:37.79,0:04:42.21,Main,Adalmann,0000,0000,0000,,Its cloistered emperor is the god's voice, \Nbut their identity is unknown.
+Dialogue: 0,0:04:42.21,0:04:46.30,Main,Adalmann,0000,0000,0000,,The nation is run by a group \Ncalled the Imperial Agency.
+Dialogue: 0,0:04:46.48,0:04:49.68,Main,Adalmann,0000,0000,0000,,When I was there, \Nthe Western Holy Church was
+Dialogue: 0,0:04:49.68,0:04:52.68,Main,Adalmann,0000,0000,0000,,no more than a branch \Nof the Imperial Agency.
+Dialogue: 0,0:04:53.30,0:04:58.41,Main,Adalmann,0000,0000,0000,,The Western Holy Church's only goal \Nis to proselytize Luminism,
+Dialogue: 0,0:04:58.41,0:05:01.69,Main,Adalmann,0000,0000,0000,,and as such, they \Npossessed no military force.
+Dialogue: 0,0:05:02.09,0:05:05.44,Main,Adalmann,0000,0000,0000,,Then, to protect believers \Nfrom the threat posed by monsters,
+Dialogue: 0,0:05:05.44,0:05:11.47,Main,Adalmann,0000,0000,0000,,the Temple Knights were founded, \Nand subsequently welcomed by all nations.
+Dialogue: 0,0:05:11.70,0:05:17.38,Main,Adalmann,0000,0000,0000,,But then friction began to arise \Nbetween Lubelius and other countries.
+Dialogue: 0,0:05:17.38,0:05:21.62,Main,Adalmann,0000,0000,0000,,This led to the creation \Nof the emperor's personal guard:
+Dialogue: 0,0:05:21.90,0:05:23.74,Main,Adalmann,0000,0000,0000,,the Master Rooks.
+Dialogue: 0,0:05:24.20,0:05:28.75,Main,Adalmann,0000,0000,0000,,With extraordinary strength and the \Nauthority to give orders to the Temple Knights,
+Dialogue: 0,0:05:28.75,0:05:32.29,Main,Adalmann,0000,0000,0000,,even the consuls, the highest \Npowers in the Imperial Agency,
+Dialogue: 0,0:05:32.29,0:05:36.04,Main,Adalmann,0000,0000,0000,,could do no more than make requests of them.
+Dialogue: 0,0:05:36.69,0:05:38.61,Main,Adalmann,0000,0000,0000,,After that, Lubelius's situation changed.
+Dialogue: 0,0:05:38.61,0:05:41.00,Main,Adalmann,0000,0000,0000,,They gained a new military \Nforce called the Crusaders,
+Dialogue: 0,0:05:41.00,0:05:44.29,Main,Adalmann,0000,0000,0000,,and the power of \Nthe Church grew drastically.
+Dialogue: 0,0:05:44.57,0:05:46.07,Main,Rimuru,0000,0000,0000,,Why?
+Dialogue: 0,0:05:46.29,0:05:52.49,Main,Adalmann,0000,0000,0000,,Well, I believe the cause was a group of \Nindividuals known as the Seven Days Clergy.
+Dialogue: 0,0:05:52.79,0:05:58.11,Main,Adalmann,0000,0000,0000,,When I was there, their authority was \Nsecond only to the cloistered emperor's,
+Dialogue: 0,0:05:58.11,0:06:01.09,Main,Adalmann,0000,0000,0000,,but they were a terribly shady bunch.
+Dialogue: 0,0:06:01.69,0:06:04.86,Main,Adalmann,0000,0000,0000,,The Western Holy Church \Nbecame thoroughly corrupted.
+Dialogue: 0,0:06:04.86,0:06:08.50,Main,Adalmann,0000,0000,0000,,They set a trap for me, and in the end...
+Dialogue: 0,0:06:08.50,0:06:10.65,Main,Rimuru,0000,0000,0000,,You've been through a lot, huh?
+Dialogue: 0,0:06:11.03,0:06:14.66,Main,Adalmann,0000,0000,0000,,At any rate, the Crusaders \Nwere reduced to a mere façade,
+Dialogue: 0,0:06:14.66,0:06:18.10,Main,Adalmann,0000,0000,0000,,and Hinata Sakaguchi rebuilt them \Ninto the most powerful of knights.
+Dialogue: 0,0:06:18.10,0:06:20.44,Main,Adalmann,0000,0000,0000,,Thus Lubelius gained its \Ntwo governing houses—
+Dialogue: 0,0:06:20.44,0:06:23.38,Main,Adalmann,0000,0000,0000,,the Crusaders and the Master Rooks.
+Dialogue: 0,0:06:23.66,0:06:25.88,Main,Adalmann,0000,0000,0000,,Please be wary of Lubelius.
+Dialogue: 0,0:06:25.88,0:06:31.26,Main,Adalmann,0000,0000,0000,,They have the Ten Great Saints, \Nwho are of the Enlightened class.
+Dialogue: 0,0:06:31.26,0:06:34.14,Main,Rimuru,0000,0000,0000,,Ten Great Saints... \Nof the Enlightened class?
+Dialogue: 0,0:06:34.60,0:06:35.46,Italics_Top,Raphael,0000,0000,0000,,Answer.
+Dialogue: 0,0:06:34.74,0:06:35.66,sign_30547_367_Answer,Text,0000,0000,0000,,{\fad(0,125)\c&HBBE1E6&\3c&H001120&\blur2}Answer
+Dialogue: 0,0:06:35.46,0:06:39.58,Italics_Top,Raphael,0000,0000,0000,,This is the state humans evolve into \Nafter overcoming many rigorous trials.
+Dialogue: 0,0:06:38.91,0:06:41.58,sign_4961_43_It_hurts,Text,0000,0000,0000,,{\fad(425,0)\pos(320,265)\blur2\an2}Enlightened
+Dialogue: 0,0:06:39.58,0:06:41.45,Italics_Top,Raphael,0000,0000,0000,,Similar to the Demon Lord factor.
+Dialogue: 0,0:06:41.79,0:06:46.35,Main,Adalmann,0000,0000,0000,,They are the members of the Master \NRooks known as the Three Battlesages.
+Dialogue: 0,0:06:46.65,0:06:49.20,Main,Adalmann,0000,0000,0000,,They include the leaders \Nof the six Crusaders
+Dialogue: 0,0:06:49.20,0:06:51.04,Main,Adalmann,0000,0000,0000,,and Hinata Sakaguchi.
+Dialogue: 0,0:06:51.76,0:06:55.94,Main,Shuna,0000,0000,0000,,So... who are the four people \Naccompanying Hinata here?
+Dialogue: 0,0:06:55.94,0:06:58.71,Main,Benimaru,0000,0000,0000,,It's likely they're members \Nof the Ten Great Saints.
+Dialogue: 0,0:06:58.71,0:07:01.27,Main,Soei,0000,0000,0000,,If the Temple Knights are on the move,
+Dialogue: 0,0:07:01.27,0:07:03.37,Main,Soei,0000,0000,0000,,the Master Rooks and \Nthe Three Battlesages are, too.
+Dialogue: 0,0:07:03.98,0:07:05.52,Main,Adalmann,0000,0000,0000,,O God,
+Dialogue: 0,0:07:05.52,0:07:11.36,Main,Adalmann,0000,0000,0000,,as former cardinal, allow me \Nto remonstrate with this Hinata woman.
+Dialogue: 0,0:07:11.73,0:07:15.22,Main,Adalmann,0000,0000,0000,,I can convince her to convert \Nfrom her creed to your—
+Dialogue: 0,0:07:15.22,0:07:16.68,Main,Rimuru,0000,0000,0000,,Hey, hang on, now.
+Dialogue: 0,0:07:16.68,0:07:20.16,Main,Rimuru,0000,0000,0000,,I don't need any of that. You can go now.
+Dialogue: 0,0:07:20.16,0:07:20.81,Main,Adalmann,0000,0000,0000,,Huh?
+Dialogue: 0,0:07:22.95,0:07:25.60,Main,Diablo,0000,0000,0000,,I see. That is one way, indeed.
+Dialogue: 0,0:07:25.60,0:07:27.34,Main,Shion,0000,0000,0000,,A marvelous idea.
+Dialogue: 0,0:07:27.34,0:07:28.84,Main,Rimuru,0000,0000,0000,,What are you guys talking about?!
+Dialogue: 0,0:07:28.84,0:07:30.97,Main,Rimuru,0000,0000,0000,,You're just making all \Nthis even more confusing!
+Dialogue: 0,0:07:32.96,0:07:34.72,Main,Rimuru,0000,0000,0000,,We've got all the information now.
+Dialogue: 0,0:07:34.72,0:07:37.39,Main,Rimuru,0000,0000,0000,,I guess it's time to start \Nputting together a counter-plan.
+Dialogue: 0,0:07:38.76,0:07:40.31,Main,Veldora,0000,0000,0000,,Sounds like it's my turn.
+Dialogue: 0,0:07:40.31,0:07:43.89,Main,Rimuru,0000,0000,0000,,No, I'm leaving you in charge \Nof our last line of defense.
+Dialogue: 0,0:07:43.89,0:07:44.69,Main,Veldora,0000,0000,0000,,What?!
+Dialogue: 0,0:07:44.88,0:07:46.68,Main,Rimuru,0000,0000,0000,,Sounds pretty cool, right?
+Dialogue: 0,0:07:46.68,0:07:49.09,Main,Rimuru,0000,0000,0000,,Our last line of defense!
+Dialogue: 0,0:07:46.82,0:07:49.86,sign_4961_43_It_hurts,Text,0000,0000,0000,,{\fad(1125,0)\an8\pos(320,20)\c&H039ACE&\3c&H001033&}Last Line of Defense
+Dialogue: 0,0:07:50.01,0:07:53.78,Main,Rimuru,0000,0000,0000,,I really think you're the only \None I can count on to do it...
+Dialogue: 0,0:07:53.78,0:07:57.46,Main,Veldora,0000,0000,0000,,But of course! I was thinking \Nthe same thing myself!
+Dialogue: 0,0:07:57.46,0:08:00.25,Italics,Rimuru,0000,0000,0000,,Good. That'll keep him \Nfrom going on a rampage.
+Dialogue: 0,0:08:00.84,0:08:04.25,Main,Benimaru,0000,0000,0000,,I will now announce the roster \Nfor Sir Youm's reinforcements.
+Dialogue: 0,0:08:04.42,0:08:07.81,Main,Benimaru,0000,0000,0000,,The 100 Goblin Riders, led by Gobta.
+Dialogue: 0,0:08:08.11,0:08:12.61,Main,Benimaru,0000,0000,0000,,The 4,000 Green Numbers, \Nled by the 100 Kurenai.
+Dialogue: 0,0:08:12.80,0:08:16.01,Main,Benimaru,0000,0000,0000,,Finally, the 100 Hiryu, led by Gabiru.
+Dialogue: 0,0:08:16.01,0:08:19.01,Main,Benimaru,0000,0000,0000,,This force of 4,300 will serve \Nas the reinforcements.
+Dialogue: 0,0:08:19.01,0:08:20.70,Main,Benimaru,0000,0000,0000,,Any comments?
+Dialogue: 0,0:08:20.70,0:08:22.57,Main,Gobta,0000,0000,0000,,Wait, me?!
+Dialogue: 0,0:08:22.87,0:08:23.94,Main,Benimaru,0000,0000,0000,,Is there a problem?
+Dialogue: 0,0:08:24.20,0:08:26.94,Main,Gobta,0000,0000,0000,,Er, no... No problem.
+Dialogue: 0,0:08:28.01,0:08:30.09,Main,Benimaru,0000,0000,0000,,Hakuro will command the reinforcements.
+Dialogue: 0,0:08:30.09,0:08:32.94,Main,Benimaru,0000,0000,0000,,If anything happens, I will set \Nout right away to back him up.
+Dialogue: 0,0:08:32.94,0:08:34.68,Main,Hakuro,0000,0000,0000,,You can count on me.
+Dialogue: 0,0:08:34.68,0:08:36.06,Main,Gobta,0000,0000,0000,,Roger that.
+Dialogue: 0,0:08:36.31,0:08:37.97,Main,Rimuru,0000,0000,0000,,Ranga, you awake?
+Dialogue: 0,0:08:38.18,0:08:40.24,Main,Ranga,0000,0000,0000,,Master, are we moving out?
+Dialogue: 0,0:08:40.24,0:08:43.26,Main,Rimuru,0000,0000,0000,,You need a workout every \Nnow and then, too, right?
+Dialogue: 0,0:08:43.26,0:08:45.18,Main,Rimuru,0000,0000,0000,,Stick with Gobta and keep him safe.
+Dialogue: 0,0:08:45.18,0:08:48.25,Main,Gobta,0000,0000,0000,,I feel a lot better knowing \NRanga will be with me!
+Dialogue: 0,0:08:48.25,0:08:49.41,Main,Ranga,0000,0000,0000,,It shall be done!
+Dialogue: 0,0:08:49.41,0:08:52.42,Main,Ranga,0000,0000,0000,,Lady Shion has taught me \Nhow to exercise restraint!
+Dialogue: 0,0:08:53.47,0:08:55.01,Main,Rimuru,0000,0000,0000,,O-Okay...
+Dialogue: 0,0:08:55.01,0:08:58.22,Main,Rimuru,0000,0000,0000,,S-So, Diablo, what are you \Ngoing to do about your plan?
+Dialogue: 0,0:08:58.74,0:09:01.72,Main,Diablo,0000,0000,0000,,I was not expecting 30,000 reinforcements.
+Dialogue: 0,0:09:01.72,0:09:05.00,Main,Diablo,0000,0000,0000,,I formulated my plan on the assumption \Nthat the new king's forces
+Dialogue: 0,0:09:05.00,0:09:08.27,Main,Diablo,0000,0000,0000,,would total about 10,000 at most...
+Dialogue: 0,0:09:08.77,0:09:13.06,Main,Diablo,0000,0000,0000,,First, as soon as the new \Nking Edward mobilized troops,
+Dialogue: 0,0:09:13.06,0:09:16.43,Main,Diablo,0000,0000,0000,,I had Edmaris send \Na letter asking for the reason.
+Dialogue: 0,0:09:17.20,0:09:21.83,Main,Diablo,0000,0000,0000,,The new king would be under no obligation \Nto fulfill a contract formed by Edmaris,
+Dialogue: 0,0:09:21.83,0:09:25.67,Main,Diablo,0000,0000,0000,,so he would execute Edmaris and \Nemphasize the nullification of his vow.
+Dialogue: 0,0:09:25.92,0:09:28.89,Main,Rimuru,0000,0000,0000,,And then, if we got mad \Nand took military action,
+Dialogue: 0,0:09:28.89,0:09:32.89,Main,Rimuru,0000,0000,0000,,the Western Provinces might \Ncome together to fight back.
+Dialogue: 0,0:09:32.88,0:09:35.88,sign_17935_188_Barren_Lands,Text,0000,0000,0000,,{\fad(0,1275)\3c&HADBCBE&\bord1.5\blur2\an2\fs16\c&H363A3B&\pos(334,278)}Blumund Kingdom
+Dialogue: 0,0:09:32.88,0:09:39.64,sign_17935_188_Barren_Lands,Text,0000,0000,0000,,{\3c&HB3BFC8&\bord2\blur2\pos(164,78)\an8\fs18\c&H363A3B&}Kingdom of Falmuth
+Dialogue: 0,0:09:32.88,0:09:39.64,sign_17935_188_Barren_Lands,Text,0000,0000,0000,,{\3c&HBDDCE0&\bord2\blur2\an2\fs16\c&H363A3B&\pos(414,117)}Nidol Domain
+Dialogue: 0,0:09:32.88,0:09:39.64,sign_17935_188_Barren_Lands,Text,0000,0000,0000,,{\3c&HB3BFC8&\bord2\blur2\an2\fs18\c&H363A3B&\pos(533,206)}Jura Tempest Federation
+Dialogue: 0,0:09:33.25,0:09:36.36,Main,Diablo,0000,0000,0000,,Edmaris is currently \Nsheltering in the Nidol Domain,
+Dialogue: 0,0:09:36.36,0:09:38.86,Main,Diablo,0000,0000,0000,,under the protection of Sir Youm.
+Dialogue: 0,0:09:39.75,0:09:42.43,Main,Benimaru,0000,0000,0000,,The Nidol Domain has 5,000 soldiers.
+Dialogue: 0,0:09:42.43,0:09:45.16,Main,Benimaru,0000,0000,0000,,The plan was that you \Nwould use transport magic
+Dialogue: 0,0:09:45.16,0:09:49.15,Main,Benimaru,0000,0000,0000,,to send our force of 4,300 there, as well...
+Dialogue: 0,0:09:49.44,0:09:53.46,Main,Rimuru,0000,0000,0000,,But if an army of 30,000 is coming, \Nthat won't be enough.
+Dialogue: 0,0:09:53.78,0:09:57.36,Main,Rimuru,0000,0000,0000,,I mean, worst case, we do have \Nthe option of giving up this time.
+Dialogue: 0,0:09:57.36,0:10:00.87,Main,Rimuru,0000,0000,0000,,If I waive their remaining debt, \Nwe can avoid war, right?
+Dialogue: 0,0:10:00.87,0:10:05.24,Main,Shion,0000,0000,0000,,You mustn't! That will cause \Nall of them to look down on you!
+Dialogue: 0,0:10:06.56,0:10:08.96,Main,Diablo,0000,0000,0000,,We most certainly will not give up.
+Dialogue: 0,0:10:09.28,0:10:12.85,Main,Diablo,0000,0000,0000,,Great Rimuru, you will allow \Nme to handle this, yes?
+Dialogue: 0,0:10:12.85,0:10:17.97,Main,Rimuru,0000,0000,0000,,Yeah, but... I just don't want to \Nhurt anyone who's not involved.
+Dialogue: 0,0:10:18.15,0:10:19.99,Main,Diablo,0000,0000,0000,,That will not be a problem.
+Dialogue: 0,0:10:19.99,0:10:22.63,Main,Diablo,0000,0000,0000,,If that is what my king desires,
+Dialogue: 0,0:10:22.63,0:10:26.46,Main,Diablo,0000,0000,0000,,it is my duty as your \Nretainer to see it through.
+Dialogue: 0,0:10:26.46,0:10:27.98,Main,Rimuru,0000,0000,0000,,What are you going to do?
+Dialogue: 0,0:10:28.64,0:10:30.64,Main,Diablo,0000,0000,0000,,I will find the killer.
+Dialogue: 0,0:10:30.64,0:10:34.96,Main,Diablo,0000,0000,0000,,The one who tried to frame me \Nwith such a crime.
+Dialogue: 0,0:10:35.16,0:10:37.99,Italics,Rimuru,0000,0000,0000,,Oh, boy. He's pretty pissed.
+Dialogue: 0,0:10:38.32,0:10:43.56,Main,Diablo,0000,0000,0000,,There may be some among the \N30,000 who have ties to the killer.
+Dialogue: 0,0:10:43.56,0:10:46.50,Main,Diablo,0000,0000,0000,,I will conduct a gentle interrogation.
+Dialogue: 0,0:10:46.50,0:10:51.28,Italics,Rimuru,0000,0000,0000,,Yikes! There's not a single \Nshred of gentleness in him now!
+Dialogue: 0,0:10:51.64,0:10:53.89,Main,Benimaru,0000,0000,0000,,If you're going, we have \Nnothing to worry about.
+Dialogue: 0,0:10:53.89,0:10:54.84,Main,Benimaru,0000,0000,0000,,Hakuro.
+Dialogue: 0,0:10:55.07,0:10:58.66,Main,Benimaru,0000,0000,0000,,Can you subjugate the new king's \Nforces without any loss of life?
+Dialogue: 0,0:10:58.99,0:11:01.15,Main,Hakuro,0000,0000,0000,,That should not be a problem.
+Dialogue: 0,0:11:01.15,0:11:01.72,Main,Rimuru,0000,0000,0000,,Huh?
+Dialogue: 0,0:11:01.72,0:11:04.74,Main,Hakuro,0000,0000,0000,,It would have been easier to finish \Nit all at once with an ambush,
+Dialogue: 0,0:11:04.74,0:11:07.43,Main,Hakuro,0000,0000,0000,,but that would not serve \Nas training for our troops.
+Dialogue: 0,0:11:07.43,0:11:08.08,Main,Rimuru,0000,0000,0000,,Wait, what?
+Dialogue: 0,0:11:08.08,0:11:08.94,Main,Benimaru,0000,0000,0000,,True.
+Dialogue: 0,0:11:09.16,0:11:11.98,Main,Benimaru,0000,0000,0000,,Gabiru, have plenty \Nof healing potions ready.
+Dialogue: 0,0:11:11.46,0:11:12.50,Main - Top,Rimuru,0000,0000,0000,,What, now?
+Dialogue: 0,0:11:11.98,0:11:14.36,Main,Gabiru,0000,0000,0000,,Understood! You can count on me!
+Dialogue: 0,0:11:14.52,0:11:18.36,Italics,Rimuru,0000,0000,0000,,This whole thing is just \Nmoving right along without me...
+Dialogue: 0,0:11:18.61,0:11:21.03,Main,Shion,0000,0000,0000,,Great Rimuru, it looks like \Nwe won't need to worry
+Dialogue: 0,0:11:21.03,0:11:22.99,Main,Shion,0000,0000,0000,,about the conquest \Nof the Kingdom of Falmuth.
+Dialogue: 0,0:11:22.99,0:11:25.43,Main,Rimuru,0000,0000,0000,,Y-Yeah, I guess so.
+Dialogue: 0,0:11:25.62,0:11:27.28,Main,Rimuru,0000,0000,0000,,Best of luck, all of you.
+Dialogue: 0,0:11:27.28,0:11:28.50,Main,All,0000,0000,0000,,Yes, sir!
+Dialogue: 0,0:11:32.96,0:11:37.00,Main,Rimuru,0000,0000,0000,,Now, that just leaves who's going to \Ndeal with Hinata and her crew.
+Dialogue: 0,0:11:37.22,0:11:39.61,Main,Soei,0000,0000,0000,,Great Rimuru, urgent news.
+Dialogue: 0,0:11:39.61,0:11:41.56,Main,Soei,0000,0000,0000,,Movement has been observed \Namong the Crusaders.
+Dialogue: 0,0:11:41.56,0:11:43.26,Main,Rimuru,0000,0000,0000,,Something happened to Hinata's group?
+Dialogue: 0,0:11:43.26,0:11:44.08,Main,Soei,0000,0000,0000,,No.
+Dialogue: 0,0:11:44.30,0:11:47.71,Main,Soei,0000,0000,0000,,Hokuso, who was watching \Nthe Kingdom of Engrassia,
+Dialogue: 0,0:11:47.71,0:11:50.07,Main,Soei,0000,0000,0000,,reported that 100 mounted \Ntroops just departed.
+Dialogue: 0,0:11:50.07,0:11:51.31,Main,Rimuru,0000,0000,0000,,What?!
+Dialogue: 0,0:11:53.14,0:11:56.16,Main,Soei,0000,0000,0000,,It seems certain that they \Nare on their way here.
+Dialogue: 0,0:11:59.12,0:12:01.25,Main,Rimuru,0000,0000,0000,,Are they going to join up with Hinata?
+Dialogue: 0,0:12:01.25,0:12:02.28,Main,Soei,0000,0000,0000,,That is unclear.
+Dialogue: 0,0:12:02.53,0:12:06.07,Main,Soei,0000,0000,0000,,Hinata is estimated to arrive \Nhere in two weeks at the soonest,
+Dialogue: 0,0:12:06.07,0:12:09.34,Main,Soei,0000,0000,0000,,and the force following her will \Nlikely arrive around the same time.
+Dialogue: 0,0:12:09.34,0:12:12.99,Main,Rimuru,0000,0000,0000,,Hm... So if I deal with Hinata myself,
+Dialogue: 0,0:12:12.99,0:12:15.20,Main,Rimuru,0000,0000,0000,,what do we do about the other four?
+Dialogue: 0,0:12:15.43,0:12:16.27,Italics_Top,Raphael,0000,0000,0000,,Answer.
+Dialogue: 0,0:12:16.27,0:12:19.71,Italics_Top,Raphael,0000,0000,0000,,The only one who warrants vigilance \Nis Hinata Sakaguchi herself.
+Dialogue: 0,0:12:19.71,0:12:21.79,Italics,Rimuru,0000,0000,0000,,Yeah, that's why I'm struggling with this.
+Dialogue: 0,0:12:21.79,0:12:22.97,Italics,Rimuru,0000,0000,0000,,Are you okay?
+Dialogue: 0,0:12:22.97,0:12:26.06,Italics,Rimuru,0000,0000,0000,,I feel like you were more \Nreliable as Great Sage.
+Dialogue: 0,0:12:28.85,0:12:30.81,Main,Veldora,0000,0000,0000,,Yes! I've got it!
+Dialogue: 0,0:12:30.81,0:12:34.56,Main,Veldora,0000,0000,0000,,What if I were to just happen \Nto test out my Dragon Breath?
+Dialogue: 0,0:12:34.80,0:12:36.79,Main,Veldora,0000,0000,0000,,You can say it was an accidental shot!
+Dialogue: 0,0:12:36.79,0:12:38.07,Main,Rimuru,0000,0000,0000,,You be quiet!
+Dialogue: 0,0:12:38.07,0:12:41.57,Main,Rimuru,0000,0000,0000,,The last line of defense shows up {\i1}last{\i0}, \Nat the very end!
+Dialogue: 0,0:12:41.95,0:12:45.92,Italics,Rimuru,0000,0000,0000,,If he does that, and then it turns \Nout Hinata just wanted to talk...
+Dialogue: 0,0:12:45.92,0:12:46.69,Italics_Top,Raphael,0000,0000,0000,,Notice.
+Dialogue: 0,0:12:46.69,0:12:49.09,Italics_Top,Raphael,0000,0000,0000,,The likelihood of that \Nbeing the case is high.
+Dialogue: 0,0:12:49.09,0:12:49.77,Italics,Rimuru,0000,0000,0000,,Huh?
+Dialogue: 0,0:12:50.30,0:12:54.70,Italics,Rimuru,0000,0000,0000,,So maybe there's still a \Nchance we can talk things out...
+Dialogue: 0,0:12:55.56,0:12:59.07,Italics,Rimuru,0000,0000,0000,,Shizu-san was worried about \Nwhere Hinata had ended up, too.
+Dialogue: 0,0:12:59.84,0:13:02.65,Italics,Rimuru,0000,0000,0000,,I don't want us to just start killing \Neach other, no questions asked.
+Dialogue: 0,0:13:04.89,0:13:08.16,Italics,Rimuru,0000,0000,0000,,If negotiations do break down, then...
+Dialogue: 0,0:13:09.85,0:13:11.26,Main,Rimuru,0000,0000,0000,,Okay, I've decided.
+Dialogue: 0,0:13:11.49,0:13:15.24,Main,Rimuru,0000,0000,0000,,Let's do our best to avoid any \Ndeaths among the Holy Knights, too.
+Dialogue: 0,0:13:19.02,0:13:20.30,Main,Shion,0000,0000,0000,,In other words,
+Dialogue: 0,0:13:20.30,0:13:23.30,Main,Shion,0000,0000,0000,,it's okay to slice them all up \Nand put them to sleep, right?
+Dialogue: 0,0:13:23.52,0:13:25.86,Main,Shion,0000,0000,0000,,I-I'm just kidding!
+Dialogue: 0,0:13:26.27,0:13:27.10,Main,Shion,0000,0000,0000,,Ahem.
+Dialogue: 0,0:13:27.31,0:13:29.94,Main,Shion,0000,0000,0000,,In other words, we avoid \Nkilling any Holy Knights
+Dialogue: 0,0:13:29.94,0:13:33.12,Main,Shion,0000,0000,0000,,while continuing to prevent any \Nof our own from being killed.
+Dialogue: 0,0:13:33.12,0:13:36.97,Main,Shion,0000,0000,0000,,And Great Rimuru will defeat the \Nenemy leader in the meantime, yes?
+Dialogue: 0,0:13:36.97,0:13:40.27,Main,Rimuru,0000,0000,0000,,Yep, you got it. \NI'm glad you understand the plan.
+Dialogue: 0,0:13:40.27,0:13:42.42,Main,Shion,0000,0000,0000,,In that case, I have an idea!
+Dialogue: 0,0:13:42.42,0:13:43.13,Main,Rimuru,0000,0000,0000,,Huh?!
+Dialogue: 0,0:13:43.13,0:13:44.45,Main,Rimuru,0000,0000,0000,,Let's hear it.
+Dialogue: 0,0:13:44.45,0:13:45.45,Main,Shion,0000,0000,0000,,Okay!
+Dialogue: 0,0:13:45.45,0:13:48.06,Main,Shion,0000,0000,0000,,My Yomigaeri team happens \Nto have 100 members.
+Dialogue: 0,0:13:48.06,0:13:50.06,Main,Shion,0000,0000,0000,,An even match for the Crusaders!
+Dialogue: 0,0:13:50.06,0:13:52.36,Main,Shion,0000,0000,0000,,I think we should take them on.
+Dialogue: 0,0:13:52.43,0:13:53.40,Main,Rimuru,0000,0000,0000,,Are you nuts?!
+Dialogue: 0,0:13:53.40,0:13:56.43,Main,Rimuru,0000,0000,0000,,The Yomigaeri members \Nare only around rank C in skill!
+Dialogue: 0,0:13:56.60,0:13:59.28,Main,Rimuru,0000,0000,0000,,It wouldn't be an even match at all!
+Dialogue: 0,0:13:59.28,0:14:02.32,Main,Benimaru,0000,0000,0000,,No, I think her idea could work.
+Dialogue: 0,0:14:02.32,0:14:02.93,Main,Rimuru,0000,0000,0000,,Huh?
+Dialogue: 0,0:14:03.07,0:14:08.03,Main - Top,Benimaru,0000,0000,0000,,The Yomigaeri members have the extra \Nskills Complete Memory and Self-Recreation.
+Dialogue: 0,0:14:08.53,0:14:10.86,Main - Top,Benimaru,0000,0000,0000,,It's unlikely any normal \Nattacks would kill them,
+Dialogue: 0,0:14:10.86,0:14:14.26,Main - Top,Benimaru,0000,0000,0000,,so their weakness could actually bait \Nthe Holy Knights into complacency.
+Dialogue: 0,0:14:14.83,0:14:16.39,Main,Benimaru,0000,0000,0000,,We can take advantage of that.
+Dialogue: 0,0:14:16.62,0:14:19.44,Main,Rimuru,0000,0000,0000,,They're ideal for buying us time, you mean?
+Dialogue: 0,0:14:19.78,0:14:21.16,Main,Shion,0000,0000,0000,,Precisely!
+Dialogue: 0,0:14:21.44,0:14:25.38,Main,Benimaru,0000,0000,0000,,Great Rimuru, if necessary, \Nmy Kurenai will come to their aid.
+Dialogue: 0,0:14:26.14,0:14:27.76,Main,Benimaru,0000,0000,0000,,Gobwa, will that do?
+Dialogue: 0,0:14:27.99,0:14:28.64,Main,Gobwa,0000,0000,0000,,Yes, sir.
+Dialogue: 0,0:14:29.01,0:14:31.38,Main,Benimaru,0000,0000,0000,,This is Kurenai's leader, Gobwa.
+Dialogue: 0,0:14:31.51,0:14:35.64,sign_4961_43_It_hurts,Text,0000,0000,0000,,{\fad(500,0)\pos(404,288)\c&HFDFEFF&\an2\fs14\blur2}Kurenai Leader\N{\fs22}Gobwa
+Dialogue: 0,0:14:31.93,0:14:35.66,Main - Top,Gobwa,0000,0000,0000,,I have given my men just as much \Ntraining as Lady Shion has her own.
+Dialogue: 0,0:14:35.94,0:14:40.65,Main - Top,Gobwa,0000,0000,0000,,Please allow us to make use of that \Nstrength to help you now, Great Rimuru.
+Dialogue: 0,0:14:40.65,0:14:43.54,Main,Rimuru,0000,0000,0000,,Okay, then. I'll be counting on you, Shion.
+Dialogue: 0,0:14:43.54,0:14:44.36,Main,Shion,0000,0000,0000,,Right!
+Dialogue: 0,0:14:44.66,0:14:47.42,Main,Rimuru,0000,0000,0000,,Gobwa, was it? I'm counting \Non you to back her up.
+Dialogue: 0,0:14:47.42,0:14:50.55,Main,Gobwa,0000,0000,0000,,Of course. I will live up \Nto your trust, Great Rimuru.
+Dialogue: 0,0:14:50.87,0:14:54.93,Main,Rimuru,0000,0000,0000,,That just leaves the four \Npeople traveling with Hinata.
+Dialogue: 0,0:14:54.93,0:14:58.34,Main,Rimuru,0000,0000,0000,,The only ones we have who can face \Noff against Enlightened right now are...
+Dialogue: 0,0:15:00.64,0:15:02.85,Main,Rimuru,0000,0000,0000,,I'll be dealing with Hinata.
+Dialogue: 0,0:15:02.85,0:15:06.14,Main,Rimuru,0000,0000,0000,,Veldora's out of the question. \NGeld's on hold.
+Dialogue: 0,0:15:06.14,0:15:11.82,Main,Rimuru,0000,0000,0000,,Diablo, Ranga, Hakuro, and Gabiru need \Nto focus on the Kingdom of Falmuth.
+Dialogue: 0,0:15:11.82,0:15:13.47,Main,Rimuru,0000,0000,0000,,Which means...
+Dialogue: 0,0:15:14.10,0:15:18.33,Main,Rimuru,0000,0000,0000,,Only Benimaru, Shion, \Nand Soei will be free to move around.
+Dialogue: 0,0:15:18.33,0:15:20.14,Main,Benimaru,0000,0000,0000,,I'll go, of course.
+Dialogue: 0,0:15:20.48,0:15:23.46,Main,Soei,0000,0000,0000,,I can use my body doubles to gather intel.
+Dialogue: 0,0:15:23.46,0:15:26.84,Main,Soei,0000,0000,0000,,Soka and her companions have \Nproven quite useful, as well.
+Dialogue: 0,0:15:26.84,0:15:30.30,Main,Shion,0000,0000,0000,,And I, as your secretary, \Nwill always be at your side!
+Dialogue: 0,0:15:30.56,0:15:31.48,Italics_Top,Raphael,0000,0000,0000,,Notice.
+Dialogue: 0,0:15:30.74,0:15:31.70,sign_30547_367_Answer,Text,0000,0000,0000,,{\fad(0,175)\3c&H122A36&\c&HBFE3DF&\blur2}Notice
+Dialogue: 0,0:15:31.67,0:15:35.20,Italics_Top,Raphael,0000,0000,0000,,Considering the possibility that they \Nmay have Enlightened in their detached force,
+Dialogue: 0,0:15:32.45,0:15:38.33,sign_4961_43_It_hurts,Text,0000,0000,0000,,{\fad(425,0)\pos(320,265)\blur2\an2}Enlightened
+Dialogue: 0,0:15:35.20,0:15:37.98,Italics_Top,Raphael,0000,0000,0000,,it would likely be wise to \Nsend some troops there, as well.
+Dialogue: 0,0:15:38.52,0:15:41.08,Italics,Rimuru,0000,0000,0000,,Oh, yeah, I guess that's \Nanother possible issue.
+Dialogue: 0,0:15:41.59,0:15:42.78,Main,Rimuru,0000,0000,0000,,Hold up, Soei.
+Dialogue: 0,0:15:42.78,0:15:45.26,Main,Rimuru,0000,0000,0000,,Is there anyone among \Nthe Holy Knights traveling
+Dialogue: 0,0:15:45.26,0:15:47.15,Main,Rimuru,0000,0000,0000,,apart from Hinata who seems dangerous?
+Dialogue: 0,0:15:49.50,0:15:52.76,Main,Soei,0000,0000,0000,,I am certain they are all above rank A,
+Dialogue: 0,0:15:53.02,0:15:55.67,Main,Soei,0000,0000,0000,,but none seem to have an \Nexceptionally massive presence.
+Dialogue: 0,0:15:56.26,0:16:00.34,Main,Rimuru,0000,0000,0000,,It's the strongest ones who are the best \Nat concealing their presence, though.
+Dialogue: 0,0:16:00.87,0:16:03.65,Main,Rimuru,0000,0000,0000,,Shion, I want you to keep \Nan eye on their detached force, too.
+Dialogue: 0,0:16:03.89,0:16:06.66,Main,Rimuru,0000,0000,0000,,And Kurenai will be under Shion's command.
+Dialogue: 0,0:16:06.66,0:16:08.35,Main,Rimuru,0000,0000,0000,,Is that okay, Benimaru?
+Dialogue: 0,0:16:08.35,0:16:13.61,Main,Benimaru,0000,0000,0000,,Soei and I can each take on two of \NHinata the Saint's four companions.
+Dialogue: 0,0:16:14.08,0:16:18.15,Main,Rigurd,0000,0000,0000,,Wait a moment, Great Rimuru! \NI believe this is where you need me!
+Dialogue: 0,0:16:18.15,0:16:18.62,Main,Rimuru,0000,0000,0000,,Huh?
+Dialogue: 0,0:16:18.62,0:16:21.02,Main,Shuna,0000,0000,0000,,If we're talking about \Nusing him, you have me, too.
+Dialogue: 0,0:16:21.02,0:16:21.66,Main,Rimuru,0000,0000,0000,,Huh?!
+Dialogue: 0,0:16:21.66,0:16:24.41,Main,Rigur,0000,0000,0000,,You have me, too! \NI won't let Gobta take all the glory!
+Dialogue: 0,0:16:24.41,0:16:25.96,Main,Rimuru,0000,0000,0000,,Okay, just hang on!
+Dialogue: 0,0:16:26.12,0:16:29.04,Main,Rimuru,0000,0000,0000,,I think the risk is a little \Ntoo much for you guys.
+Dialogue: 0,0:16:29.04,0:16:31.67,Main,Gobwa,0000,0000,0000,,Wh-What is this about? \NWe're in a meeting right now!
+Dialogue: 0,0:16:31.67,0:16:35.04,Main,Suphia,0000,0000,0000,,Yeah, and we wanna be \Na part of your meeting, too!
+Dialogue: 0,0:16:35.04,0:16:35.93,Main,Albis,0000,0000,0000,,Now, Suphia.
+Dialogue: 0,0:16:35.93,0:16:38.27,Main,Albis,0000,0000,0000,,Don't go in swinging like that.
+Dialogue: 0,0:16:38.51,0:16:40.32,Main,Suphia,0000,0000,0000,,Hey, we're comin' in.
+Dialogue: 0,0:16:40.56,0:16:43.73,Main,Suphia,0000,0000,0000,,Let us help you, too, Great Rimuru.
+Dialogue: 0,0:16:43.94,0:16:49.97,Main,Albis,0000,0000,0000,,Demon Lord Rimuru, please grant us \Nthe opportunity to repay our debt to you.
+Dialogue: 0,0:16:50.22,0:16:51.99,Main,Rimuru,0000,0000,0000,,You'll help us?
+Dialogue: 0,0:16:51.99,0:16:52.88,Main,Suphia,0000,0000,0000,,Yeah.
+Dialogue: 0,0:16:52.88,0:16:56.87,Main,Suphia,0000,0000,0000,,There won't be a better time \Nfor us to return the favor.
+Dialogue: 0,0:16:57.02,0:17:01.32,Main,Rimuru,0000,0000,0000,,But you can't take any action \Nwithout Carrion's permission, can you?
+Dialogue: 0,0:17:01.32,0:17:05.84,Main,Albis,0000,0000,0000,,He would be more likely to rebuke \Nus if we did nothing right now.
+Dialogue: 0,0:17:06.17,0:17:08.32,Main,Benimaru,0000,0000,0000,,We can trust them.
+Dialogue: 0,0:17:08.90,0:17:09.92,Main,Rimuru,0000,0000,0000,,Can I count on you?
+Dialogue: 0,0:17:10.21,0:17:11.16,Main,Albis,0000,0000,0000,,Please do.
+Dialogue: 0,0:17:11.16,0:17:13.26,Main,Suphia,0000,0000,0000,,We're grateful to hear you ask that.
+Dialogue: 0,0:17:16.16,0:17:17.73,Main,Rimuru,0000,0000,0000,,Let me say one last thing.
+Dialogue: 0,0:17:18.39,0:17:22.39,Main,Rimuru,0000,0000,0000,,If it comes down to a battle and maintaining \Nour current position becomes difficult,
+Dialogue: 0,0:17:22.39,0:17:25.33,Main,Rimuru,0000,0000,0000,,immediately switch your focus \Nto annihilating your opponents.
+Dialogue: 0,0:17:25.72,0:17:28.12,Main,Rimuru,0000,0000,0000,,Our friends' lives take priority.
+Dialogue: 0,0:17:28.36,0:17:32.37,Main,Rimuru,0000,0000,0000,,Understand that this is \Nall pointless if any of you die.
+Dialogue: 0,0:17:33.03,0:17:35.80,Main,Rimuru,0000,0000,0000,,I expect all of us to overcome \Nthis, just like last time!
+Dialogue: 0,0:17:35.80,0:17:36.87,Main,Rimuru,0000,0000,0000,,That is all!
+Dialogue: 0,0:17:36.87,0:17:38.12,Main,All,0000,0000,0000,,Yes, sir!
+Dialogue: 0,0:17:46.36,0:17:48.12,Main,Glenda,0000,0000,0000,,Just as planned, huh?
+Dialogue: 0,0:17:48.35,0:17:50.63,Main,Glenda,0000,0000,0000,,They haven't figured out what we're doing.
+Dialogue: 0,0:17:52.08,0:17:57.49,Main,Elder1,0000,0000,0000,,I heard that witch was a clever one, \Nbut she falls short of my expectations.
+Dialogue: 0,0:17:57.49,0:18:00.39,Main,Elder2,0000,0000,0000,,Still, we cannot let our guard down.
+Dialogue: 0,0:18:00.39,0:18:01.61,Main,Elder3,0000,0000,0000,,Indeed.
+Dialogue: 0,0:18:01.61,0:18:06.52,Main,Elder3,0000,0000,0000,,Imprudent schemes are powerless \Nin the face of pure military prowess.
+Dialogue: 0,0:18:06.90,0:18:12.42,Main,Granville,0000,0000,0000,,That said, Damrada, it would appear \Nthey have seen through your lies.
+Dialogue: 0,0:18:14.56,0:18:16.00,Main,Damrada,0000,0000,0000,,Not a problem.
+Dialogue: 0,0:18:16.00,0:18:18.11,Main,Damrada,0000,0000,0000,,We still gained something in return.
+Dialogue: 0,0:18:18.45,0:18:21.85,Main,Damrada,0000,0000,0000,,I refer to your trust, \Nmy venerable Granville.
+Dialogue: 0,0:18:22.60,0:18:23.84,Main,Granville,0000,0000,0000,,Laughable.
+Dialogue: 0,0:18:24.09,0:18:29.29,Main,Granville,0000,0000,0000,,I know the east's objective is to create \Nchaos in the west so you can sell weapons,
+Dialogue: 0,0:18:29.29,0:18:33.81,Main,Granville,0000,0000,0000,,and then to mobilize the empire \Nonce we have grown exhausted.
+Dialogue: 0,0:18:34.14,0:18:38.01,Main,Damrada,0000,0000,0000,,You figured it out. \NBrilliant, my venerable Granville.
+Dialogue: 0,0:18:39.15,0:18:41.90,Main,Granville,0000,0000,0000,,Well, no matter. Let's get to the point.
+Dialogue: 0,0:18:42.56,0:18:45.90,Main,Granville,0000,0000,0000,,Eliminating Hinata is a goal we both share.
+Dialogue: 0,0:18:46.15,0:18:48.13,Main,Granville,0000,0000,0000,,I am correct in saying that, yes?
+Dialogue: 0,0:18:48.13,0:18:49.52,Main,Damrada,0000,0000,0000,,Yes, of course.
+Dialogue: 0,0:18:49.88,0:18:52.48,Main,Damrada,0000,0000,0000,,The biggest obstacle \Nin our way, the Evil Dragon,
+Dialogue: 0,0:18:52.48,0:18:56.40,Main,Damrada,0000,0000,0000,,can be negotiated with now, \Nafter being placated by Demon Lord Rimuru.
+Dialogue: 0,0:18:56.40,0:18:59.17,Main,Damrada,0000,0000,0000,,That means we do have options.
+Dialogue: 0,0:18:59.42,0:19:03.28,Main,Damrada,0000,0000,0000,,The next challenge we face is \Nthe threat of the Western Holy Church.
+Dialogue: 0,0:19:03.47,0:19:06.61,Main,Granville,0000,0000,0000,,Oh? And we don't even register as a threat?
+Dialogue: 0,0:19:06.61,0:19:08.00,Main,Damrada,0000,0000,0000,,Certainly not.
+Dialogue: 0,0:19:08.00,0:19:11.75,Main,Damrada,0000,0000,0000,,The Five Great Elders are quite shrewd.
+Dialogue: 0,0:19:12.19,0:19:14.80,Main,Damrada,0000,0000,0000,,After the empire takes over the west,
+Dialogue: 0,0:19:14.80,0:19:18.28,Main,Damrada,0000,0000,0000,,why don't we control its economy together?
+Dialogue: 0,0:19:18.28,0:19:21.26,Main,Granville,0000,0000,0000,,Together? Don't make me laugh.
+Dialogue: 0,0:19:22.48,0:19:26.16,Main,Damrada,0000,0000,0000,,Will you have us as enemies, then?
+Dialogue: 0,0:19:27.07,0:19:29.14,Main,Glenda,0000,0000,0000,,Where does a measly arms dealer
+Dialogue: 0,0:19:29.14,0:19:32.28,Main,Glenda,0000,0000,0000,,get off talking to the \Nhonorable Granville like that?
+Dialogue: 0,0:19:32.62,0:19:34.48,Main,Damrada,0000,0000,0000,,A gun, eh?
+Dialogue: 0,0:19:34.77,0:19:38.20,Main,Damrada,0000,0000,0000,,I'm surprised to see they're \Nin distribution in the west.
+Dialogue: 0,0:19:38.20,0:19:40.86,Main,Glenda,0000,0000,0000,,Oh, you know what this is?
+Dialogue: 0,0:19:41.06,0:19:43.05,Main,Granville,0000,0000,0000,,Stand down, Glenda.
+Dialogue: 0,0:19:44.27,0:19:48.37,Main,Granville,0000,0000,0000,,We do not wish to tip the scales \Ntoward either Engrassia or Falmuth.
+Dialogue: 0,0:19:48.75,0:19:52.08,Main,Granville,0000,0000,0000,,We cannot have our lands taken \Nover by a Demon Lord.
+Dialogue: 0,0:19:52.84,0:19:55.00,Main,Damrada,0000,0000,0000,,We also find nothing amusing in the notion
+Dialogue: 0,0:19:55.00,0:19:59.84,Main,Damrada,0000,0000,0000,,of our sales channel through \Nthe Dwarven Kingdom being stolen.
+Dialogue: 0,0:19:59.84,0:20:04.47,Main,Damrada,0000,0000,0000,,Demon Lord Clayman, a good \Nbusiness partner of ours, is dead.
+Dialogue: 0,0:20:04.47,0:20:07.23,Main,Damrada,0000,0000,0000,,We have a bone to pick \Nwith Demon Lord Rimuru.
+Dialogue: 0,0:20:07.49,0:20:10.56,Main,Damrada,0000,0000,0000,,Naturally, we will work with you. So—
+Dialogue: 0,0:20:10.56,0:20:12.78,Main,Granville,0000,0000,0000,,We have the matter of Hinata covered.
+Dialogue: 0,0:20:12.78,0:20:15.04,Main,Glenda,0000,0000,0000,,Yeah, no doubt about that.
+Dialogue: 0,0:20:15.04,0:20:17.59,Main,Glenda,0000,0000,0000,,Hinata is heading for Tempest.
+Dialogue: 0,0:20:17.59,0:20:20.86,Main,Damrada,0000,0000,0000,,Then, as planned, I shall \Neliminate the demon working
+Dialogue: 0,0:20:20.86,0:20:23.69,Main,Damrada,0000,0000,0000,,behind the scenes in the Kingdom of Falmuth.
+Dialogue: 0,0:20:23.69,0:20:24.76,Main,Granville,0000,0000,0000,,Indeed.
+Dialogue: 0,0:20:24.76,0:20:29.20,Main,Granville,0000,0000,0000,,Glenda, assist Edward in cornering Edmaris.
+Dialogue: 0,0:20:29.20,0:20:30.62,Main,Glenda,0000,0000,0000,,Yeah, I know.
+Dialogue: 0,0:20:30.92,0:20:33.73,Main,Granville,0000,0000,0000,,Once he knows Hinata \Nis on her way to slay him,
+Dialogue: 0,0:20:33.73,0:20:36.38,Main,Granville,0000,0000,0000,,Demon Lord Rimuru will not \Nbe quick to make any moves.
+Dialogue: 0,0:20:36.38,0:20:43.13,Main,Damrada,0000,0000,0000,,But if Hinata Sakaguchi is successful \Nin defeating Demon Lord Rimuru...
+Dialogue: 0,0:20:43.13,0:20:44.77,Main,Granville,0000,0000,0000,,Relax.
+Dialogue: 0,0:20:45.22,0:20:48.89,Main,Granville,0000,0000,0000,,Rimuru is not like the other Demon Lords.
+Dialogue: 0,0:20:49.23,0:20:52.41,Main,Granville,0000,0000,0000,,He is a danger that will need \Nto be eliminated eventually,
+Dialogue: 0,0:20:52.41,0:20:54.52,Main,Granville,0000,0000,0000,,but we have taken the necessary steps.
+Dialogue: 0,0:20:57.50,0:20:59.94,Main,Damrada,0000,0000,0000,,I'll leave you to it, then.
+Dialogue: 0,0:21:02.01,0:21:03.84,Main,Glenda,0000,0000,0000,,That infuriating bastard!
+Dialogue: 0,0:21:03.84,0:21:05.74,Main,Glenda,0000,0000,0000,,How dare he look down on us like that?
+Dialogue: 0,0:21:06.35,0:21:08.12,Main,Granville,0000,0000,0000,,Don't say that, Glenda.
+Dialogue: 0,0:21:08.54,0:21:14.24,Main,Granville,0000,0000,0000,,They are the secret society \Nthat rules the underworld in the east:
+Dialogue: 0,0:21:15.26,0:21:17.99,Main,Granville,0000,0000,0000,,none other than Cerberus.
+Dialogue: 0,0:21:17.99,0:21:20.04,Main,Granville,0000,0000,0000,,And he is one of their leaders, \NDamrada of Gold.
+Dialogue: 0,0:21:20.24,0:21:21.17,Main,Granville,0000,0000,0000,,That said...
+Dialogue: 0,0:21:21.52,0:21:24.11,Main,Granville,0000,0000,0000,,It may not be so easy for them.
+Dialogue: 0,0:21:24.11,0:21:29.78,Main,Granville,0000,0000,0000,,The demon they face is \Nno mere Archdemon, after all.
+Dialogue: 0,0:21:29.78,0:21:31.56,Main,Glenda,0000,0000,0000,,If it comes down to it, I'll—
+Dialogue: 0,0:21:31.85,0:21:34.32,Main,Granville,0000,0000,0000,,I'm sure it wouldn't be a problem for you,
+Dialogue: 0,0:21:34.32,0:21:38.34,Main,Granville,0000,0000,0000,,but the other two Battlesages \Nare also involved, just in case.
+Dialogue: 0,0:21:38.82,0:21:42.59,Main,Elder2,0000,0000,0000,,It is vital that we reduce the number of \Npawns at Demon Lord Rimuru's disposal.
+Dialogue: 0,0:21:42.59,0:21:44.92,Main,Elder3,0000,0000,0000,,And even if that is not possible,
+Dialogue: 0,0:21:44.92,0:21:48.20,Main,Elder3,0000,0000,0000,,it will make victory \Nfor the allied forces inevitable.
+Dialogue: 0,0:21:48.48,0:21:53.45,Main,Granville,0000,0000,0000,,Glenda, use Cerberus to halt \Nthe demon's movements.
+Dialogue: 0,0:21:53.45,0:21:55.30,Main,Glenda,0000,0000,0000,,Yep, I'm on it.
+Dialogue: 0,0:21:55.30,0:21:59.48,Main,Glenda,0000,0000,0000,,I, Glenda Attley, accept this task.
+Dialogue: 0,0:21:59.48,0:22:01.63,Main,Granville,0000,0000,0000,,I've had Blood Shadow conduct maneuvers
+Dialogue: 0,0:22:01.84,0:22:04.40,Main,Granville,0000,0000,0000,,to get Saare and Grigori to take action.
+Dialogue: 0,0:22:04.40,0:22:07.88,Main,Glenda,0000,0000,0000,,Got it. All for the Rozzo family...
+Dialogue: 0,0:22:07.88,0:22:11.35,Main,Glenda,0000,0000,0000,,and for my freedom.
+Dialogue: 0,0:22:14.34,0:22:16.68,Main,Granville,0000,0000,0000,,That will do, will it not, Maribel?
+Dialogue: 0,0:22:16.68,0:22:20.16,Main,Maribel,0000,0000,0000,,Yes. Yes, Grandfather.
+Dialogue: 0,0:22:20.16,0:22:23.94,Main,Maribel,0000,0000,0000,,Demon Lord Rimuru has his hands \Nfull with Hinata the Saint.
+Dialogue: 0,0:22:24.32,0:22:27.45,Main,Maribel,0000,0000,0000,,We will use this opportunity \Nto quell the civil war in Falmuth
+Dialogue: 0,0:22:27.45,0:22:29.80,Main,Maribel,0000,0000,0000,,via the Western Provinces' intervention.
+Dialogue: 0,0:22:30.25,0:22:32.95,Main,Maribel,0000,0000,0000,,In the name of the new king, Edward.
+Dialogue: 0,0:22:33.44,0:22:37.52,Main,Maribel,0000,0000,0000,,And then Edward will be indebted to you.
+Dialogue: 0,0:22:38.26,0:22:41.60,Main,Granville,0000,0000,0000,,Indeed. That's right, Maribel.
+Dialogue: 0,0:22:41.96,0:22:47.42,Main,Granville,0000,0000,0000,,No one is allowed to interfere \Nin the garden that the Rozzos control.
+Dialogue: 0,0:22:48.82,0:22:51.19,Main,Maribel,0000,0000,0000,,The world exists to serve the Rozzos!
+Dialogue: 0,0:22:51.19,0:22:53.75,Main,Elders,0000,0000,0000,,The world exists to serve the Rozzos!
+Dialogue: 0,0:24:25.42,0:24:28.03,Italics_Top,Raphael,0000,0000,0000,,Next time, "Saint and Demon Clash."
+Dialogue: 0,0:24:26.02,0:24:29.98,Next_Ep_Title,Title,0000,0000,0000,,{\fad(925,0)\c&H030E4C&\3c&HCBDEE8&}Saint and Demon{\bord0} {\u1\c&HCBDEE8&}Clash
+
+ 
